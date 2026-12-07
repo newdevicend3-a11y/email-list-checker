@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "functions": {
+    "/_middleware": {
+      "runtime": "nodejs",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next\\/static|_next\\/image|favicon.ico|robots.txt).*))(\\.json|\\.rsc|\\.segments\\/.+\\.segment\\.rsc)?[\\/#\\?]?$",
+          "originalSource": "/((?!_next/static|_next/image|favicon.ico|robots.txt).*)"
+        }
+      ]
+    },
+    "/api/jobs/[id]/send": {
+      "maxDuration": 60
+    },
+    "/api/jobs/[id]/step": {
+      "maxDuration": 120
+    },
+    "/api/smtp/probe": {
+      "maxDuration": 60
+    }
+  }
+}

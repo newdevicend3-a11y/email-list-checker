@@ -1,0 +1,21 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/instance/route": "app/api/instance/route.js",
+  "/api/integrations/route": "app/api/integrations/route.js",
+  "/api/integrations/telegram/route": "app/api/integrations/telegram/route.js",
+  "/api/jobs/[id]/export/route": "app/api/jobs/[id]/export/route.js",
+  "/api/jobs/[id]/route": "app/api/jobs/[id]/route.js",
+  "/api/jobs/[id]/send/route": "app/api/jobs/[id]/send/route.js",
+  "/api/jobs/[id]/step/route": "app/api/jobs/[id]/step/route.js",
+  "/api/jobs/route": "app/api/jobs/route.js",
+  "/api/keys/[id]/route": "app/api/keys/[id]/route.js",
+  "/api/keys/route": "app/api/keys/route.js",
+  "/api/keys/validate/route": "app/api/keys/validate/route.js",
+  "/api/presets/[id]/route": "app/api/presets/[id]/route.js",
+  "/api/presets/route": "app/api/presets/route.js",
+  "/api/providers/test/route": "app/api/providers/test/route.js",
+  "/api/smtp/probe/route": "app/api/smtp/probe/route.js",
+  "/page": "app/page.js"
+}

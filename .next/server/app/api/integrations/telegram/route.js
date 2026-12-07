@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/integrations/telegram/route.js")
+R.c("server/chunks/[root-of-the-server]__19uzeb59n9lx0._.js")
+R.c("server/chunks/src_db_schema_ts_1v71cyrqi2qt9._.js")
+R.c("server/chunks/src_lib_telegram_ts_0ysg2aj42jeux._.js")
+R.c("server/chunks/[root-of-the-server]__15bjnu5yieigz._.js")
+R.c("server/chunks/_04502xnr8qm_z._.js")
+R.c("server/chunks/_086ytb-t51thu._.js")
+R.c("server/chunks/_next-internal_server_app_api_integrations_telegram_route_actions_1vmyc_c130wyg.js")
+R.m(49982)
+module.exports=R.m(49982).exports

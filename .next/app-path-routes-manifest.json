@@ -1,0 +1,21 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/health/route": "/api/health",
+  "/api/instance/route": "/api/instance",
+  "/api/integrations/route": "/api/integrations",
+  "/api/integrations/telegram/route": "/api/integrations/telegram",
+  "/api/jobs/[id]/export/route": "/api/jobs/[id]/export",
+  "/api/jobs/[id]/route": "/api/jobs/[id]",
+  "/api/jobs/[id]/send/route": "/api/jobs/[id]/send",
+  "/api/jobs/[id]/step/route": "/api/jobs/[id]/step",
+  "/api/jobs/route": "/api/jobs",
+  "/api/keys/[id]/route": "/api/keys/[id]",
+  "/api/keys/route": "/api/keys",
+  "/api/keys/validate/route": "/api/keys/validate",
+  "/api/presets/[id]/route": "/api/presets/[id]",
+  "/api/presets/route": "/api/presets",
+  "/api/providers/test/route": "/api/providers/test",
+  "/api/smtp/probe/route": "/api/smtp/probe",
+  "/page": "/"
+}
